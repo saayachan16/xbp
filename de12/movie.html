@@ -1,0 +1,260 @@
+
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CINEMA INDEX</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            background-color: #ffffff;
+            color: #444444;
+            font-family: "Yu Gothic", "Meiryo", sans-serif;
+        }
+
+        /* ヘッダー */
+        header {
+            text-align: center;
+            padding: 35px 20px;
+            border-bottom: 1px solid #eeeeee;
+        }
+
+        header h1 {
+            color: #d78da8;
+            font-size: 32px;
+            letter-spacing: 4px;
+            margin: 0;
+        }
+
+        header p {
+            color: #999999;
+            font-size: 13px;
+            letter-spacing: 2px;
+            margin-top: 10px;
+        }
+
+        /* メイン */
+        main {
+            max-width: 950px;
+            margin: 0 auto;
+            padding: 50px 25px;
+        }
+
+        .intro {
+            text-align: center;
+            padding: 35px 20px 45px;
+        }
+
+        .intro h2 {
+            font-size: 24px;
+            color: #555555;
+            margin-bottom: 20px;
+        }
+
+        .intro p {
+            font-size: 14px;
+            line-height: 2.2;
+            color: #777777;
+        }
+
+        /* 見出し */
+        .section-title {
+            text-align: center;
+            margin: 35px 0;
+        }
+
+        .section-title h2 {
+            font-size: 22px;
+            color: #d78da8;
+            letter-spacing: 2px;
+        }
+
+        .section-title p {
+            font-size: 12px;
+            color: #aaaaaa;
+        }
+
+        /* 機能紹介 */
+.feature-list {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 15px;
+    margin-top: 25px;
+}
+
+@media (max-width: 700px) {
+    .feature-list {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+        .feature {
+            padding: 28px 22px;
+            border: 1px solid #f0e5e9;
+            border-radius: 12px;
+            background-color: #ffffff;
+            text-align: center;
+            transition: 0.3s;
+        }
+
+        .feature:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 5px 18px rgba(180, 130, 150, 0.12);
+        }
+
+        .feature .icon {
+            font-size: 30px;
+            margin-bottom: 12px;
+        }
+
+        .feature h3 {
+            color: #d78da8;
+            font-size: 17px;
+            margin-bottom: 12px;
+        }
+
+        .feature p {
+            font-size: 13px;
+            line-height: 1.9;
+            color: #777777;
+            margin: 0;
+        }
+
+        /* メッセージ */
+        .message {
+            text-align: center;
+            margin-top: 65px;
+            padding: 35px 15px;
+            background-color: #fff8fa;
+            border-radius: 12px;
+        }
+
+        .message h2 {
+            color: #d78da8;
+            font-size: 19px;
+        }
+
+        .message p {
+            color: #777777;
+            font-size: 13px;
+            line-height: 2;
+        }
+
+        /* フッター */
+        footer {
+            text-align: center;
+            padding: 25px;
+            border-top: 1px solid #eeeeee;
+            color: #aaaaaa;
+            font-size: 11px;
+            letter-spacing: 1px;
+        }
+
+        @media (max-width: 600px) {
+            header h1 {
+                font-size: 25px;
+            }
+
+            main {
+                padding: 30px 18px;
+            }
+
+            .intro h2 {
+                font-size: 20px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>CINEMA INDEX</h1>
+        <p>FIND YOUR FAVORITE MOVIE</p>
+    </header>
+
+    <main>
+
+        <section class="intro">
+            <h2>今日の気分に、物語をひとつ。</h2>
+
+            <p>
+                CINEMA INDEXは、さまざまな映画の情報を検索し、
+                お気に入りの作品を見つけることができる映画情報アプリです。<br>
+                映画のジャンルやあらすじをチェックしながら、
+                自分にぴったりの一本を探すことができます。
+            </p>
+        </section>
+
+        <section>
+            <div class="section-title">
+                <h2>FUNCTION</h2>
+                <p>アプリの主な機能</p>
+            </div>
+
+            <div class="feature-list">
+
+                <div class="feature">
+                    <div class="icon">🎬</div>
+                    <h3>映画情報の閲覧</h3>
+                    <p>
+                        映画のポスターやタイトル、あらすじなど、
+                        作品の詳しい情報を確認できます。
+                    </p>
+                </div>
+
+                <div class="feature">
+                    <div class="icon">🔍</div>
+                    <h3>映画の検索</h3>
+                    <p>
+                        気になる映画のタイトルなどから、
+                        観たい作品を探すことができます。
+                    </p>
+                </div>
+
+                <div class="feature">
+                    <div class="icon">♡</div>
+                    <h3>お気に入り</h3>
+                    <p>
+                        気になった映画をお気に入りに登録して、
+                        いつでも見返すことができます。
+                    </p>
+                </div>
+
+                <div class="feature">
+                    <div class="icon">⭐</div>
+                    <h3>映画の評価</h3>
+                    <p>
+                        映画を評価して、
+                        自分のお気に入りの作品を記録できます。
+                    </p>
+
+                </div>
+                    <a href="./eiga.html" target="_blank">ソースコードはここから</a></li> 
+
+    </footer>
+            </div>
+        </section>
+
+        <section class="message">
+            <h2>Find Your Next Favorite Movie ♡</h2>
+            <p>
+                まだ知らない素敵な映画に出会えるかも。<br>
+                CINEMA INDEXでお気に入りの一本を見つけよう！
+            </p>
+        </section>
+
+    </main>
+
+    <footer>
+        © 2026 CINEMA INDEX
+<br>
+
+
+</body>
+</html>
