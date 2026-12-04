@@ -52,6 +52,119 @@ span.blackback{
     color: #efefef;
 }
 
+/* ========== portfolio home ========== */
+body.portfolio-home {
+    width: min(960px, calc(100% - 40px));
+    min-height: calc(100vh - 80px);
+    margin: 40px auto;
+    padding: 48px 56px;
+    box-sizing: border-box;
+    color: #393939;
+    background: #ffffff;
+    border: 1px solid #e7eaee;
+    border-radius: 16px;
+    box-shadow: 0 12px 36px rgba(35, 43, 55, 0.08);
+}
+
+body.portfolio-home logotohome {
+    display: block;
+    margin-bottom: 24px;
+}
+
+body.portfolio-home logotohome img {
+    border: 3px solid #ffffff;
+    box-shadow: 0 4px 14px rgba(35, 43, 55, 0.14);
+}
+
+body.portfolio-home h1 {
+    margin: 0 0 8px;
+    padding-bottom: 18px;
+    color: #252a31;
+    font-size: clamp(2rem, 5vw, 3rem);
+    line-height: 1.2;
+    border-bottom: 2px solid #edf0f3;
+}
+
+body.portfolio-home h2 {
+    margin: 32px 0 16px;
+    color: #555d68;
+    font-size: 1.15rem;
+}
+
+body.portfolio-home ol {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    counter-reset: portfolio;
+}
+
+body.portfolio-home ol li {
+    counter-increment: portfolio;
+    margin: 10px 0;
+}
+
+body.portfolio-home ol li::before {
+    content: counter(portfolio);
+    display: inline-grid;
+    width: 32px;
+    height: 32px;
+    margin-right: 12px;
+    place-items: center;
+    color: #ffffff;
+    background: #6f7e91;
+    border-radius: 50%;
+    font-size: 0.85rem;
+    font-weight: 700;
+    vertical-align: middle;
+}
+
+body.portfolio-home a {
+    color: #3f5d78;
+    text-decoration: none;
+}
+
+body.portfolio-home ol a {
+    display: inline-flex;
+    min-height: 42px;
+    padding: 0 16px;
+    align-items: center;
+    background: #f8fafb;
+    border: 1px solid #e5e9ed;
+    border-radius: 8px;
+    transition: background 0.2s ease, border-color 0.2s ease, transform 0.2s ease;
+}
+
+body.portfolio-home a:hover,
+body.portfolio-home a:focus-visible {
+    color: #1f455f;
+    text-decoration: underline;
+}
+
+body.portfolio-home ol a:hover,
+body.portfolio-home ol a:focus-visible {
+    background: #ffffff;
+    border-color: #aeb9c4;
+    transform: translateY(-1px);
+    text-decoration: none;
+}
+
+@media (max-width: 640px) {
+    body.portfolio-home {
+        width: 100%;
+        min-height: 100vh;
+        margin: 0;
+        padding: 32px 20px;
+        border: 0;
+        border-radius: 0;
+        box-shadow: none;
+    }
+
+    body.portfolio-home ol a {
+        width: calc(100% - 32px);
+        box-sizing: border-box;
+    }
+}
+
 /* ========== app introduction ========== */
 body.app-introduction {
     max-width: 1120px;
