@@ -25,30 +25,119 @@ html, body {
 	font-size: 16px;
 	font-family: sans-serif;
 	color: #393939;
-    margin-left: 15px;
-    margin-bottom: 40px;
-	background: #efefef;
+    margin: 0;
+	background: #f7f8fa;
 }
-h1{
-    text-indent: 0em;
+
+body {
+    width: min(960px, calc(100% - 40px));
+    min-height: calc(100vh - 80px);
+    margin: 40px auto;
+    padding: 48px 56px;
+    box-sizing: border-box;
+    background: #ffffff;
+    border: 1px solid #e7eaee;
+    border-radius: 16px;
+    box-shadow: 0 12px 36px rgba(35, 43, 55, 0.08);
 }
-h2{
-    margin-left: 1em;
-    margin-top: 1em;
+
+logotohome {
+    display: block;
+    margin-bottom: 24px;
 }
-h3{
-    margin-left: 2em;
+
+logotohome img,
+logo img {
+    border: 3px solid #ffffff;
+    box-shadow: 0 4px 14px rgba(35, 43, 55, 0.14);
 }
-div{
-    margin-top: 1em;
-    margin-left: 3em;
+
+h1 {
+    margin: 0 0 8px;
+    padding-bottom: 18px;
+    color: #252a31;
+    font-size: clamp(2rem, 5vw, 3rem);
+    line-height: 1.2;
+    border-bottom: 2px solid #edf0f3;
 }
-p{
-    margin-left: 3em;
+
+h2 {
+    margin: 32px 0 16px;
+    color: #555d68;
+    font-size: 1.15rem;
 }
-span.blackback{
-    text-indent: 3em;
-    background: #393939;
-    color: #efefef;
+
+ol {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    counter-reset: portfolio;
+}
+
+ol li {
+    counter-increment: portfolio;
+    margin: 10px 0;
+}
+
+ol li::before {
+    content: counter(portfolio);
+    display: inline-grid;
+    width: 32px;
+    height: 32px;
+    margin-right: 12px;
+    place-items: center;
+    color: #ffffff;
+    background: #6f7e91;
+    border-radius: 50%;
+    font-size: 0.85rem;
+    font-weight: 700;
+    vertical-align: middle;
+}
+
+a {
+    color: #3f5d78;
+    text-decoration: none;
+}
+
+ol a {
+    display: inline-flex;
+    min-height: 42px;
+    padding: 0 16px;
+    align-items: center;
+    background: #f8fafb;
+    border: 1px solid #e5e9ed;
+    border-radius: 8px;
+    transition: background 0.2s ease, border-color 0.2s ease, transform 0.2s ease;
+}
+
+a:hover,
+a:focus-visible {
+    color: #1f455f;
+    text-decoration: underline;
+}
+
+ol a:hover,
+ol a:focus-visible {
+    background: #ffffff;
+    border-color: #aeb9c4;
+    transform: translateY(-1px);
+    text-decoration: none;
+}
+
+@media (max-width: 640px) {
+    body {
+        width: 100%;
+        min-height: 100vh;
+        margin: 0;
+        padding: 32px 20px;
+        border: 0;
+        border-radius: 0;
+        box-shadow: none;
+    }
+
+    ol a {
+        width: calc(100% - 32px);
+        box-sizing: border-box;
+    }
 }
 
